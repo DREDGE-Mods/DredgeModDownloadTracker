@@ -1,5 +1,87 @@
 [
   {
+    "sha": "c34ce872cb4231b5ed3327f41c38b9b818800df2",
+    "node_id": "C_kwDOJlxMQ9oAKGMzNGNlODcyY2I0MjMxYjVlZDMzMjdmNDFjMzhiOWI4MTg4MDBkZjI",
+    "commit": {
+      "author": {
+        "name": "xen-42",
+        "email": "xen-42@users.noreply.github.com",
+        "date": "2026-12-10T02:14:36Z"
+      },
+      "committer": {
+        "name": "Dredge Mod Database",
+        "email": "41898282+github-actions[bot]@users.noreply.github.com",
+        "date": "2026-12-10T02:14:36Z"
+      },
+      "message": "Update mod database",
+      "tree": {
+        "sha": "ae458f17fdb7b20abdfe774a56c6c655698382c9",
+        "url": "https://api.github.com/repos/DREDGE-Mods/DredgeModDatabase/git/trees/ae458f17fdb7b20abdfe774a56c6c655698382c9"
+      },
+      "url": "https://api.github.com/repos/DREDGE-Mods/DredgeModDatabase/git/commits/c34ce872cb4231b5ed3327f41c38b9b818800df2",
+      "comment_count": 0,
+      "verification": {
+        "verified": false,
+        "reason": "unsigned",
+        "signature": null,
+        "payload": null,
+        "verified_at": null
+      }
+    },
+    "url": "https://api.github.com/repos/DREDGE-Mods/DredgeModDatabase/commits/c34ce872cb4231b5ed3327f41c38b9b818800df2",
+    "html_url": "https://github.com/DREDGE-Mods/DredgeModDatabase/commit/c34ce872cb4231b5ed3327f41c38b9b818800df2",
+    "comments_url": "https://api.github.com/repos/DREDGE-Mods/DredgeModDatabase/commits/c34ce872cb4231b5ed3327f41c38b9b818800df2/comments",
+    "author": {
+      "login": "xen-42",
+      "id": 22628069,
+      "node_id": "MDQ6VXNlcjIyNjI4MDY5",
+      "avatar_url": "https://avatars.githubusercontent.com/u/22628069?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/xen-42",
+      "html_url": "https://github.com/xen-42",
+      "followers_url": "https://api.github.com/users/xen-42/followers",
+      "following_url": "https://api.github.com/users/xen-42/following{/other_user}",
+      "gists_url": "https://api.github.com/users/xen-42/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/xen-42/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/xen-42/subscriptions",
+      "organizations_url": "https://api.github.com/users/xen-42/orgs",
+      "repos_url": "https://api.github.com/users/xen-42/repos",
+      "events_url": "https://api.github.com/users/xen-42/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/xen-42/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "committer": {
+      "login": "github-actions[bot]",
+      "id": 41898282,
+      "node_id": "MDM6Qm90NDE4OTgyODI=",
+      "avatar_url": "https://avatars.githubusercontent.com/in/15368?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/github-actions%5Bbot%5D",
+      "html_url": "https://github.com/apps/github-actions",
+      "followers_url": "https://api.github.com/users/github-actions%5Bbot%5D/followers",
+      "following_url": "https://api.github.com/users/github-actions%5Bbot%5D/following{/other_user}",
+      "gists_url": "https://api.github.com/users/github-actions%5Bbot%5D/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/github-actions%5Bbot%5D/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/github-actions%5Bbot%5D/subscriptions",
+      "organizations_url": "https://api.github.com/users/github-actions%5Bbot%5D/orgs",
+      "repos_url": "https://api.github.com/users/github-actions%5Bbot%5D/repos",
+      "events_url": "https://api.github.com/users/github-actions%5Bbot%5D/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/github-actions%5Bbot%5D/received_events",
+      "type": "Bot",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "parents": [
+      {
+        "sha": "88bfae27b10aff6782a82df5d3acaaefa730760d",
+        "url": "https://api.github.com/repos/DREDGE-Mods/DredgeModDatabase/commits/88bfae27b10aff6782a82df5d3acaaefa730760d",
+        "html_url": "https://github.com/DREDGE-Mods/DredgeModDatabase/commit/88bfae27b10aff6782a82df5d3acaaefa730760d"
+      }
+    ]
+  },
+  {
     "sha": "88bfae27b10aff6782a82df5d3acaaefa730760d",
     "node_id": "C_kwDOJlxMQ9oAKDg4YmZhZTI3YjEwYWZmNjc4MmE4MmRmNWQzYWNhYWVmYTczMDc2MGQ",
     "commit": {
@@ -734,88 +816,6 @@
         "sha": "8e4a282c4f3267bc609d232ea3016db3b2a7c90e",
         "url": "https://api.github.com/repos/DREDGE-Mods/DredgeModDatabase/commits/8e4a282c4f3267bc609d232ea3016db3b2a7c90e",
         "html_url": "https://github.com/DREDGE-Mods/DredgeModDatabase/commit/8e4a282c4f3267bc609d232ea3016db3b2a7c90e"
-      }
-    ]
-  },
-  {
-    "sha": "8e4a282c4f3267bc609d232ea3016db3b2a7c90e",
-    "node_id": "C_kwDOJlxMQ9oAKDhlNGEyODJjNGYzMjY3YmM2MDlkMjMyZWEzMDE2ZGIzYjJhN2M5MGU",
-    "commit": {
-      "author": {
-        "name": "xen-42",
-        "email": "xen-42@users.noreply.github.com",
-        "date": "2026-12-05T15:06:41Z"
-      },
-      "committer": {
-        "name": "Dredge Mod Database",
-        "email": "41898282+github-actions[bot]@users.noreply.github.com",
-        "date": "2026-12-05T15:06:41Z"
-      },
-      "message": "Update mod database",
-      "tree": {
-        "sha": "cd4149e6a2d2b6031f175d1fa157a2f242ff4e6b",
-        "url": "https://api.github.com/repos/DREDGE-Mods/DredgeModDatabase/git/trees/cd4149e6a2d2b6031f175d1fa157a2f242ff4e6b"
-      },
-      "url": "https://api.github.com/repos/DREDGE-Mods/DredgeModDatabase/git/commits/8e4a282c4f3267bc609d232ea3016db3b2a7c90e",
-      "comment_count": 0,
-      "verification": {
-        "verified": false,
-        "reason": "unsigned",
-        "signature": null,
-        "payload": null,
-        "verified_at": null
-      }
-    },
-    "url": "https://api.github.com/repos/DREDGE-Mods/DredgeModDatabase/commits/8e4a282c4f3267bc609d232ea3016db3b2a7c90e",
-    "html_url": "https://github.com/DREDGE-Mods/DredgeModDatabase/commit/8e4a282c4f3267bc609d232ea3016db3b2a7c90e",
-    "comments_url": "https://api.github.com/repos/DREDGE-Mods/DredgeModDatabase/commits/8e4a282c4f3267bc609d232ea3016db3b2a7c90e/comments",
-    "author": {
-      "login": "xen-42",
-      "id": 22628069,
-      "node_id": "MDQ6VXNlcjIyNjI4MDY5",
-      "avatar_url": "https://avatars.githubusercontent.com/u/22628069?v=4",
-      "gravatar_id": "",
-      "url": "https://api.github.com/users/xen-42",
-      "html_url": "https://github.com/xen-42",
-      "followers_url": "https://api.github.com/users/xen-42/followers",
-      "following_url": "https://api.github.com/users/xen-42/following{/other_user}",
-      "gists_url": "https://api.github.com/users/xen-42/gists{/gist_id}",
-      "starred_url": "https://api.github.com/users/xen-42/starred{/owner}{/repo}",
-      "subscriptions_url": "https://api.github.com/users/xen-42/subscriptions",
-      "organizations_url": "https://api.github.com/users/xen-42/orgs",
-      "repos_url": "https://api.github.com/users/xen-42/repos",
-      "events_url": "https://api.github.com/users/xen-42/events{/privacy}",
-      "received_events_url": "https://api.github.com/users/xen-42/received_events",
-      "type": "User",
-      "user_view_type": "public",
-      "site_admin": false
-    },
-    "committer": {
-      "login": "github-actions[bot]",
-      "id": 41898282,
-      "node_id": "MDM6Qm90NDE4OTgyODI=",
-      "avatar_url": "https://avatars.githubusercontent.com/in/15368?v=4",
-      "gravatar_id": "",
-      "url": "https://api.github.com/users/github-actions%5Bbot%5D",
-      "html_url": "https://github.com/apps/github-actions",
-      "followers_url": "https://api.github.com/users/github-actions%5Bbot%5D/followers",
-      "following_url": "https://api.github.com/users/github-actions%5Bbot%5D/following{/other_user}",
-      "gists_url": "https://api.github.com/users/github-actions%5Bbot%5D/gists{/gist_id}",
-      "starred_url": "https://api.github.com/users/github-actions%5Bbot%5D/starred{/owner}{/repo}",
-      "subscriptions_url": "https://api.github.com/users/github-actions%5Bbot%5D/subscriptions",
-      "organizations_url": "https://api.github.com/users/github-actions%5Bbot%5D/orgs",
-      "repos_url": "https://api.github.com/users/github-actions%5Bbot%5D/repos",
-      "events_url": "https://api.github.com/users/github-actions%5Bbot%5D/events{/privacy}",
-      "received_events_url": "https://api.github.com/users/github-actions%5Bbot%5D/received_events",
-      "type": "Bot",
-      "user_view_type": "public",
-      "site_admin": false
-    },
-    "parents": [
-      {
-        "sha": "9865a05ea2b8f3c168a49cc9fbbb21b014e226e4",
-        "url": "https://api.github.com/repos/DREDGE-Mods/DredgeModDatabase/commits/9865a05ea2b8f3c168a49cc9fbbb21b014e226e4",
-        "html_url": "https://github.com/DREDGE-Mods/DredgeModDatabase/commit/9865a05ea2b8f3c168a49cc9fbbb21b014e226e4"
       }
     ]
   }
